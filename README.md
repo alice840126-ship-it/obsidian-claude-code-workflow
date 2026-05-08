@@ -112,13 +112,13 @@ tags: []
 
 이 프로토콜 흔적이 응답에 없으면 코드 작성 자체가 hook으로 차단됩니다.
 
-→ 상세: [harness-engineering-guide](https://github.com/alice840126-ship-it/harness-engineering-guide)
+→ 상세: harness-engineering-guide (private)
 
 ---
 
 ## 🔗 연결
 
-- 방법론 원본: [harness-engineering-guide](https://github.com/alice840126-ship-it/harness-engineering-guide)
+- 방법론 원본: harness-engineering-guide (private)
 - 결과물 쇼케이스: [leverage-showcase](https://github.com/alice840126-ship-it/leverage-showcase)
 - 블로그 파이프라인 제품화: [naver-blog-auto](https://github.com/alice840126-ship-it/naver-blog-auto)
 - 네이버 블로그: [alice8401](https://blog.naver.com/alice8401)
@@ -128,7 +128,7 @@ tags: []
 ## 🙏 영감
 
 - 구요한 교수 『옵시디언 바이블』 (Cursor AI + Obsidian 국내 최초 결합)
-- Anthropic 하네스 엔지니어링 개념 → [harness-engineering-guide](https://github.com/alice840126-ship-it/harness-engineering-guide) 에서 개인 재해석
+- Anthropic 하네스 엔지니어링 개념 → harness-engineering-guide (private) 에서 개인 재해석
 
 ---
 
